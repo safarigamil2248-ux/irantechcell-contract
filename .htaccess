@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(Dockerfile|README.*|RAILWAY.*|\..*)$">
+Require all denied
+</FilesMatch>
